@@ -1,0 +1,51 @@
+
+# Shiva Priya — AI/ML Engineer
+# Animated GitHub profile powered by Readme Atelier
+
+username: shiva-priya123
+theme: terminal
+
+name: Shiva Priya Pillalamarri
+tagline: "AI/ML Engineer | Machine Learning | Generative AI | Agentic AI"
+
+about:
+  - "Building useful AI. Turning ideas into impact."
+  - "Exploring Machine Learning, Generative AI, RAG and Agentic AI."
+  - "Developing practical AI solutions with Python, Azure and modern frameworks."
+
+accent: "#00F5D4"
+
+socials:
+  github: shiva-priya123
+  linkedin: "https://www.linkedin.com/in/shiv-priya-3a84373b8/"
+  website: "https://shiva-priya-ai-ml-portfolio.vercel.app/"
+
+repos:
+  - telecom-customer-churn-prediction
+  - insurance-claims-platform
+  - azure-rag-assistant-25082002-by-priya
+  - agentic-insurance-assistant_4solutions
+
+stack:
+  - Python
+  - SQL
+  - FastAPI
+  - Scikit-learn
+  - XGBoost
+  - PySpark
+  - LangChain
+  - LangGraph
+  - MCP
+  - Azure
+  - Docker
+  - PostgreSQL
+  - MLflow
+
+sections:
+  - header
+  - socials
+  - stats
+  - activity
+  - repos
+  - stack
+  - footer
