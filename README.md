@@ -14,7 +14,7 @@
   <img src="./atelier/languages.4a2c8554.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.e564a8bc.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.75c942d2.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/shiva-priya123/telecom-customer-churn-prediction"><img src="./atelier/repo-1.bd41ce2b.svg" width="49%" alt="telecom-customer-churn-prediction"/></a>
@@ -24,6 +24,6 @@
 
 <p align="center"><img src="./atelier/stack.42e5d451.svg" width="100%" alt="Tech stack"/></p>
 
-<p align="center"><img src="./atelier/footer.9e77e4f3.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.ef95034e.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->
